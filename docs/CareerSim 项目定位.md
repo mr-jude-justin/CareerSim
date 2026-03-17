@@ -261,14 +261,14 @@ CareerSim =
 **目标：** 开源发布
 
 **任务：**
-- [ ] Web 界面（Streamlit）
-- [ ] 交互式图表
+- [ ] Web 界面（Vue3，复用 MiroFish 前端框架）
+- [ ] 交互式图表（Plotly/D3.js 职业轨迹）
 - [ ] 文档完善
 - [ ] GitHub 发布
 - [ ] 社交媒体宣传
 
 **交付物：**
-- `web/app.py`
+- `frontend/`（基于 MiroFish Vue3 改造）
 - `README.md`
 - `docs/` 完整文档
 - GitHub 仓库
@@ -430,5 +430,6 @@ cd oasis
 ---
 
 **创建日期：** 2026-03-16
+**最后更新：** 2026-03-17（工程审查，更新前端方案为 Vue3）
 **创建者：** Justin ZJZ
-**版本：** v0.1
+**版本：** v0.2
